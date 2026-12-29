@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-kubernetes-client-sample**.
+Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **sample-kubernetes-client**.
 
 ## Read the README first
 
@@ -15,16 +15,16 @@ The README explains what this sample demonstrates, how it is organised and how t
 
 ## Repository facts
 
-- GitHub: `gordon-hung/ghlearning-kubernetes-client-sample`
-- Solution: `GHLearning.KubernetesClientSample.sln`
+- GitHub: `gordon-hung/sample-kubernetes-client`
+- Solution: `SampleKubernetesClient.sln`
 - Target framework: .NET 11 (`net11.0`), defined once in `Directory.Build.props` together with `ImplicitUsings` and `Nullable`. Do not add `<TargetFramework>` to individual project files.
-- Root namespace: `GHLearning.*`. Keep namespaces aligned with project and folder names.
+- Root namespace: `SampleKubernetesClient.*`. Keep namespaces aligned with project and folder names.
 - Projects:
-  - `src/GHLearning.KubernetesClientSample.Core/GHLearning.KubernetesClientSample.Core.csproj` (library/app)
-  - `src/GHLearning.KubernetesClientSample.Infrastructure/GHLearning.KubernetesClientSample.Infrastructure.csproj` (library/app)
-  - `src/GHLearning.KubernetesClientSample.WebApi/GHLearning.KubernetesClientSample.WebApi.csproj` (web)
-  - `tests/GHLearning.KubernetesClientSample.InfrastructureTests/GHLearning.KubernetesClientSample.InfrastructureTests.csproj` (tests)
-  - `tests/GHLearning.KubernetesClientSample.WebApiTests/GHLearning.KubernetesClientSample.WebApiTests.csproj` (tests)
+  - `src/SampleKubernetesClient.Core/SampleKubernetesClient.Core.csproj` (library/app)
+  - `src/SampleKubernetesClient.Infrastructure/SampleKubernetesClient.Infrastructure.csproj` (library/app)
+  - `src/SampleKubernetesClient.WebApi/SampleKubernetesClient.WebApi.csproj` (web)
+  - `tests/SampleKubernetesClient.InfrastructureTests/SampleKubernetesClient.InfrastructureTests.csproj` (tests)
+  - `tests/SampleKubernetesClient.WebApiTests/SampleKubernetesClient.WebApiTests.csproj` (tests)
 
 ## Build and test
 

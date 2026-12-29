@@ -1,9 +1,9 @@
-﻿using GHLearning.KubernetesClientSample.Core;
-using GHLearning.KubernetesClientSample.WebApi.ViewModels;
+﻿using SampleKubernetesClient.Core;
+using SampleKubernetesClient.WebApi.ViewModels;
 
 using Microsoft.AspNetCore.Mvc;
 
-namespace GHLearning.KubernetesClientSample.WebApi.Controllers;
+namespace SampleKubernetesClient.WebApi.Controllers;
 
 [Route("api/K8s")]
 [ApiController]

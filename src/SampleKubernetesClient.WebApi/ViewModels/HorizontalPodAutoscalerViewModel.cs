@@ -1,4 +1,4 @@
-﻿namespace GHLearning.KubernetesClientSample.WebApi.ViewModels;
+﻿namespace SampleKubernetesClient.WebApi.ViewModels;
 
 public record HorizontalPodAutoscalerViewModel(
 	int MinReplicas = 1,

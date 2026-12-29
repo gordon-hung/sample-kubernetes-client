@@ -1,4 +1,4 @@
-﻿namespace GHLearning.KubernetesClientSample.Core;
+﻿namespace SampleKubernetesClient.Core;
 
 public record PodMetricsContainer(
 	string ContainerName,

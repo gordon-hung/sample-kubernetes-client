@@ -1,7 +1,7 @@
 using System.Text.Json.Nodes;
-using GHLearning.KubernetesClientSample.Core;
+using SampleKubernetesClient.Core;
 
-namespace GHLearning.KubernetesClientSample.InfrastructureTests;
+namespace SampleKubernetesClient.InfrastructureTests;
 
 public sealed class KubernetesClientTests : IAsyncLifetime
 {

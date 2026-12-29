@@ -1,12 +1,12 @@
 ﻿using System.Net;
 using System.Net.Sockets;
 using System.Reflection;
-using GHLearning.KubernetesClientSample.Infrastructure;
+using SampleKubernetesClient.Infrastructure;
 
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Options;
 
-namespace GHLearning.KubernetesClientSample.WebApi.Controllers;
+namespace SampleKubernetesClient.WebApi.Controllers;
 
 [Route("api/[controller]")]
 [ApiController]

@@ -1,0 +1,6 @@
+﻿@SampleKubernetesClient.WebApi_HostAddress = http://localhost:5198
+
+GET {{SampleKubernetesClient.WebApi_HostAddress}}/info/
+Accept: application/json
+
+###

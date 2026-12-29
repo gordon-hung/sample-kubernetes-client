@@ -1,6 +1,6 @@
-# ghlearning-kubernetes-client-sample
+# sample-kubernetes-client
 
-[![.NET](https://github.com/gordon-hung/ghlearning-kubernetes-client-sample/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-kubernetes-client-sample/actions/workflows/dotnet.yml) [![codecov](https://codecov.io/github/gordon-hung/ghlearning-kubernetes-client-sample/graph/badge.svg)](https://codecov.io/github/gordon-hung/ghlearning-kubernetes-client-sample)
+[![.NET](https://github.com/gordon-hung/sample-kubernetes-client/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-kubernetes-client/actions/workflows/dotnet.yml) [![codecov](https://codecov.io/github/gordon-hung/sample-kubernetes-client/graph/badge.svg)](https://codecov.io/github/gordon-hung/sample-kubernetes-client)
 
 **English** | [繁體中文](README.zh-TW.md)
 
@@ -27,9 +27,9 @@ API documentation is served with OpenAPI + Scalar.
 
 | Project | Responsibility |
 |---|---|
-| `GHLearning.KubernetesClientSample.Core` | `IKubernetesClient` abstraction and models |
-| `GHLearning.KubernetesClientSample.Infrastructure` | `KubernetesClient` implementation on top of the `KubernetesClient` package, `KubernetesOptions` |
-| `GHLearning.KubernetesClientSample.WebApi` | `KubernetesController`, `Program.cs` |
+| `SampleKubernetesClient.Core` | `IKubernetesClient` abstraction and models |
+| `SampleKubernetesClient.Infrastructure` | `KubernetesClient` implementation on top of the `KubernetesClient` package, `KubernetesOptions` |
+| `SampleKubernetesClient.WebApi` | `KubernetesController`, `Program.cs` |
 
 ## Configuration
 
@@ -51,7 +51,7 @@ Prerequisites: [.NET 11 SDK](https://dotnet.microsoft.com/download) and access t
 ```bash
 dotnet build
 dotnet test
-dotnet run --project src/GHLearning.KubernetesClientSample.WebApi
+dotnet run --project src/SampleKubernetesClient.WebApi
 ```
 
 No cluster is needed for the tests: `KubernetesClient` talks to a fake API server on the loopback address, and the Web API uses a substitute.

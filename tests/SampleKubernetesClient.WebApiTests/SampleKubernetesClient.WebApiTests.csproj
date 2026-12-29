@@ -17,7 +17,7 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<ProjectReference Include="..\..\src\GHLearning.KubernetesClientSample.WebApi\GHLearning.KubernetesClientSample.WebApi.csproj" />
+		<ProjectReference Include="..\..\src\SampleKubernetesClient.WebApi\SampleKubernetesClient.WebApi.csproj" />
 	</ItemGroup>
 
 </Project>

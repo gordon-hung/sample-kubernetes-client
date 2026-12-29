@@ -1,13 +1,13 @@
 using System.Collections.Concurrent;
 using System.Text.Json.Nodes;
-using GHLearning.KubernetesClientSample.Core;
+using SampleKubernetesClient.Core;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.AspNetCore.Hosting;
 using Microsoft.AspNetCore.Http;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Logging;
 
-namespace GHLearning.KubernetesClientSample.InfrastructureTests;
+namespace SampleKubernetesClient.InfrastructureTests;
 
 /// <summary>
 /// A stand-in for the Kubernetes API server on a random loopback port. The generated kubeconfig only knows this

@@ -20,7 +20,7 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<ProjectReference Include="..\..\src\GHLearning.KubernetesClientSample.Infrastructure\GHLearning.KubernetesClientSample.Infrastructure.csproj" />
+		<ProjectReference Include="..\..\src\SampleKubernetesClient.Infrastructure\SampleKubernetesClient.Infrastructure.csproj" />
 	</ItemGroup>
 
 </Project>

@@ -1,5 +1,5 @@
-﻿using GHLearning.KubernetesClientSample.Core;
-using GHLearning.KubernetesClientSample.Infrastructure;
+﻿using SampleKubernetesClient.Core;
+using SampleKubernetesClient.Infrastructure;
 
 namespace Microsoft.Extensions.DependencyInjection;
 
